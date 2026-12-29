@@ -1,0 +1,33 @@
+COLLAB-CXR H3 ANALYSIS
+======================
+Ground-truth column: gt_binary_simple_us
+Bootstrap replicates: 2000
+
+PRIMARY ANALYSIS: NO CLINICAL HISTORY
+Paired rows: 11420
+Readers: 68
+Cases: 324
+Pathologies modelled: 4
+
+Performance (AUROC / Brier):
+  unassisted_human: 0.8158 / 0.1559
+  ai_alone: 0.8050 / 0.1675
+  realized_assisted_human: 0.8416 / 0.1502
+  achievable_stacking: 0.8943 / 0.0815
+  achievable_deferral: 0.8106 / 0.1429
+
+STACKING vs realized assisted:
+  AUROC gap: 0.0527 (95% CI 0.0306, 0.0752)
+  Brier improvement: 0.0687 (95% CI 0.0541, 0.0834)
+
+DEFERRAL vs realized assisted:
+  AUROC gap: -0.0311 (95% CI -0.0527, -0.0097)
+  Brier improvement: 0.0073 (95% CI -0.0013, 0.0164)
+
+UPDATING MODEL
+Mixed model converged: True
+Assisted AI weight: 1.1950949058668365
+Truth-model AI weight: 0.5131710956215
+
+All tables, predictions, figures, audit files, and model summaries are in D:\Ye Jiancheng\results\moduleD\h3_collab_cxr.
+Review the data audit and ground-truth definition before using results in the paper.

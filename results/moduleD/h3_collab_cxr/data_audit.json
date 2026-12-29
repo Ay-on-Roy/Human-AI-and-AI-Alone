@@ -1,0 +1,26 @@
+{
+  "source_rows_after_filters": 45680,
+  "design_counts": {
+    "2": 31680,
+    "3": 14000
+  },
+  "top_level_pathologies": [
+    "106_abnormal",
+    "2_airspace_opacity",
+    "34_cardiomediastinal_abnormality",
+    "78_support_device_hardware"
+  ],
+  "ground_truth_column": "gt_binary_simple_us",
+  "ground_truth_counts": {
+    "0": 38022,
+    "1": 7658
+  },
+  "with_ai_counts": {
+    "0": 22840,
+    "1": 22840
+  },
+  "with_ch_counts": {
+    "0": 22840,
+    "1": 22840
+  }
+}

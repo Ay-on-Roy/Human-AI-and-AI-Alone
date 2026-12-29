@@ -1,0 +1,24 @@
+=== CNN EXPLORATORY ANALYSIS (moduleC_cnn.py) ===
+
+[Run: Dec 26, Status: OUT OF MEMORY]
+
+DeprecationWarning: wfdb.rdrecord is deprecated; use read_record instead
+
+repeat 0: AUROC 0.537
+
+RuntimeError: [enforce fail at alloc_cpu.cpp:117] data. DefaultCPUAllocator: 
+not enough memory: you tried to allocate 7833600 bytes.
+
+SUMMARY:
+- Successfully loaded CTG data and completed first repetition
+- Achieved AUROC 0.537 on repeat 0 (single-window all-data fold)
+- Out-of-Memory error during second repetition on conv1d layer
+- System limitation: Insufficient RAM for full 10-repeat CNN training with PyTorch
+
+PAPER ANNOTATION: 
+Mark as [EXPLORATORY - Incomplete due to computational constraints]
+Completed: 1 of 10 repetitions (0.537 AUROC preliminary)
+
+RESOURCE REQUIREMENT:
+Full CNN run requires ~50-100 GB GPU memory or optimization of model architecture
+GTX 1650 Ti 4GB insufficient for full training pipeline with standard model size

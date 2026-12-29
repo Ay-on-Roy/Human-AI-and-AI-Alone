@@ -1,0 +1,35 @@
+.venv/
+__pycache__/
+*.py[cod]
+
+# Data and large generated artifacts
+.venv/
+datasets/
+hamcs/
+hamcs_data/
+nhamcs/
+nhamcs_data/
+challenge_work/
+*.npy
+*.csv.gz
+
+# IDE/tooling and local downloads
+.visualstudio/
+visualstudio/
+VisualStudioSetup.exe
+*.exe
+
+# Logs and caches
+*.log
+logs/
+.cache/
+.pyxbld/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*~
+
+# Nested model repository
+parallel-hsmm-murmur/
+

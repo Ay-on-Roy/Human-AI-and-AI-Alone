@@ -1,0 +1,6 @@
+cohort stays: 418,100 | patients: 201,252
+test: stays 76,435, patients 56,776
+train: stays 176,912, patients 91,542 | critical 5.36%, organ_support 1.59%, death30 1.98%, return72 1.15%
+unused: stays 120,645, patients 30,048
+validation: stays 44,108, patients 22,886 | critical 5.48%, organ_support 1.60%, death30 2.09%, return72 1.11%
+itemids used: {221289: 'Epinephrine', 221662: 'Dopamine', 221749: 'Phenylephrine', 221906: 'Norepinephrine', 222315: 'Vasopressin', 225792: 'Invasive Ventilation'}

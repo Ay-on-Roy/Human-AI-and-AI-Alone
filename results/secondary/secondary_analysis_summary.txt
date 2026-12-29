@@ -1,0 +1,29 @@
+=== SECONDARY ANALYSIS - BENJAMINI-HOCHBERG CORRECTION ===
+
+[From: python secondary_bh.py - Run Dec 26 1:48 PM]
+
+Results across all modules with NHAMCS data included:
+
+        tests  q_below_05
+module                   
+A          24           6
+B          30          25
+C          24           0
+
+INTERPRETATION:
+- Module A (MIMIC + NHAMCS combined): 24 secondary outcomes tested, 6 significant at q<0.05
+- Module B (CirCor): 30 secondary outcomes tested, 25 significant at q<0.05  
+- Module C (CTG: y_ph715, y_ph705, y_bd12 combined): 24 outcomes tested, 0 significant at q<0.05
+
+Change from previous run:
+- Module A: Increased from 14 (MIMIC only) to 24 tests (now includes 10 NHAMCS secondary outcomes)
+- Module B: Unchanged at 30, still 25 significant
+- Module C: Increased from 8 (y_ph715 only) to 24 tests (now includes y_ph705 and y_bd12)
+
+Data Sources:
+✓ MIMIC: moduleA_results_y_critical.csv (root folder)
+✓ NHAMCS: moduleA_results_y_critical.csv (nhamcs/ folder, with secondary outcomes in .txt file)
+✓ CirCor: moduleB_results.csv (root folder)
+✓ CTG: moduleC_results_y_ph715.csv, moduleC_results_y_ph705.csv, moduleC_results_y_bd12.csv (root folder)
+
+Output file: secondary_tests_BH.csv (6.6 KB) - Full details with q-values for each test

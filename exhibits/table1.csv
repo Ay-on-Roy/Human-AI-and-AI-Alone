@@ -1,0 +1,9 @@
+cohort,split,cases,clusters,mean_age,female_pct,events,prevalence_pct
+A: MIMIC-IV-ED,test,76435,56776,48.89,52.06,5780,7.56
+A: MIMIC-IV-ED,train,176912,91542,50.87,53.35,9477,5.36
+A: MIMIC-IV-ED,validation,44108,22886,50.61,52.37,2415,5.48
+A: NHAMCS,test,20693,298,41.46,53.01,504,2.44
+A: NHAMCS,train,75672,1018,38.23,54.58,1243,1.64
+A: NHAMCS,validation,19906,254,37.64,52.92,352,1.77
+B: CirCor,cross-validation,942,942,,51.59,456,48.41
+C: CTU-UHB,cross-validation,552,552,,,105,19.02
